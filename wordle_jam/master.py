@@ -20,17 +20,17 @@ logger = logging.getLogger(__name__)
 
 
 class UnknownFiveLetterWordError(RuleViolationError):
-    """Raised when the word is 5-letters but not part of the game's vocabulary"""
+    """Raised when the word is not part of the game's vocabulary (name kept for clemcore parity)"""
     pass
 
 
 class WordLengthError(RuleViolationError):
-    """Raised when the word is 5-letters but not part of the game's vocabulary"""
+    """Raised when the word does not have the required mora count (4 for wordle_jam)"""
     pass
 
 
 class WordFormatError(RuleViolationError):
-    """Raised when the word is 5-letters but not part of the game's vocabulary"""
+    """Raised when the guess is not a single kana word"""
     pass
 
 
@@ -96,7 +96,7 @@ class WordGuesser(Player):
         guess = self._custom_responses.pop(0)
         if random.randint(0, 100) < 10:  # let the player occasionally win
             guess = self.target_word
-        if random.randint(0, 100) > 90:  # let the player occasionally abort (not 5-letter word)
+        if random.randint(0, 100) > 90:  # let the player occasionally abort (invalid guess)
             guess = "scrumbled eggs"
         return self.to_guesser_response("custom guesser", guess)
 
