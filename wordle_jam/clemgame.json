@@ -1,0 +1,19 @@
+[
+  {
+    "game_name": "wordle_jam",
+    "description": "ワードル 4モーラ（4音節）の単語を推測するゲーム。",
+    "main_game": "wordle_jam",
+    "players": 1,
+    "image": "none",
+    "languages": [
+      "ja"
+    ],
+    "benchmark": [
+      "2.0"
+    ],
+    "regression": "small",
+    "roles": [
+      "Guesser"
+    ]
+  }
+]
