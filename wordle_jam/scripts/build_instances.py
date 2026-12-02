@@ -74,6 +74,7 @@ def main():
     for exp in data["experiments"]:
         cc = exp["common_config"]
         cc["max_word_length"] = 4  # interpreted as 4 MORA by wordle_jam's validator
+        cc["n_turns"] = 8  # Japanese is harder than other languages: 8 attempts instead of 6
         lk = exp["lang_keywords"]
         lk["max_word_length"] = 4
         lk["official_words_list"] = game_words
@@ -86,7 +87,7 @@ def main():
         # guesser prompt: mora-based explanation
         exp["guesser_prompt"] = (
             "あなたは、単語を推測するのが大好きな言語の魔術師です。\n\n"
-            "ワードルへようこそ！4モーラ（4つの音節）で構成される日本語を、6回以内に当ててください。\n"
+            "ワードルへようこそ！4モーラ（4つの音節）で構成される日本語を、8回以内に当ててください。\n"
             "「説明:」と「推測:」というタグを使用して、各推測に対する簡潔な説明を添えてください。\n"
             "推測は平仮名またはカタカナで書きます（長音の「ー」は1モーラです。小書きの「ゃゅょっ」など、"
             "別の音節と結合して発音される文字はモーラ数を増やしません）。\n\n"

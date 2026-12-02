@@ -6,7 +6,7 @@ A provisional variant of [`wordle_ja`](../wordle_ja): instead of 5 *kana* (chara
 
 ## Game
 
-The LLM plays as the guesser. A 4-mora hiragana target word is selected, and the model has six attempts to guess it. After each guess, the model receives feedback **per mora tile** (the board is always 4 tiles wide, even when the word is 5 characters):
+The LLM plays as the guesser. A 4-mora hiragana target word is selected, and the model has **eight attempts** to guess it (4-mora words are harder than the 5-letter alphabetic versions). After each guess, the model receives feedback **per mora tile** (the board is always 4 tiles wide, even when the word is 5 characters):
 
 - 🟩 Green — correct mora in the correct position
 - 🟨 Yellow — correct mora in the wrong position
@@ -35,7 +35,7 @@ Word list source: `actually-all-corpora-frequencies` Japanese corpus + JMdict + 
 
 | Metric | Range | Description |
 |--------|-------|-------------|
-| Success | binary | Word guessed within 6 attempts |
+| Success | binary | Word guessed within 8 attempts |
 | Aborted | binary | Game ended due to repeated rule violations |
 | Speed | 0–100 | Fewer guesses → higher score |
 | Closeness | 0–20 per turn | How effectively feedback is used per turn (5×green + 3×yellow over 4 tiles) |
