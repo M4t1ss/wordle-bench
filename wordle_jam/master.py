@@ -142,6 +142,11 @@ def parse_response(player: Player, response: str, words: Dict) -> Tuple[str, str
                          key="MORE_THAN_ONE_GUESS")
 
     content = content_match[0].strip().lower()
+    # Tolerate a trailing annotation in parentheses, e.g. "ひととき   (ひ と と き)"
+    m_ann = re.search(r"\s*[(\uFF08][^()\uFF08\uFF09]*[)\uFF09]\s*$", content)
+    if m_ann and content[: m_ann.start()].strip():
+        content = content[: m_ann.start()]
+    content = " ".join(content.split()).strip()
     explanation = explanation_match.group(1).strip() if explanation_match else ""
 
     return content, explanation
@@ -258,7 +263,7 @@ class Wordle(DialogueGameMaster):
                 # perform re-prompting up to N times
                 self.state.reprompt_attempts += 1
                 if self.state.reprompt_attempts > self.state.max_retry_per_error["NOT_VALID_WORD_FOR_GAME"]:
-                    self.log_to_self("invalid format", self.state.words["game_abort"])
+                    self.log_to_self("invalid format", f'{self.state.words["game_abort"]} (abort reason: {self.state.error.key})')
                     self.state.aborted = True
                 else:  # adjust re-prompt text
                     self.set_context_for(self.guesser, self.formatter.to_gm_reprompt_for_guesser(self.state.error))
@@ -267,7 +272,7 @@ class Wordle(DialogueGameMaster):
                 # perform re-prompting up to N times
                 self.state.reprompt_attempts += 1
                 if self.state.reprompt_attempts > self.state.max_retry_per_error["INVALID_WORD_LENGTH"]:
-                    self.log_to_self("invalid format", self.state.words["game_abort"])
+                    self.log_to_self("invalid format", f'{self.state.words["game_abort"]} (abort reason: {self.state.error.key})')
                     self.state.aborted = True
                 else:  # adjust re-prompt text
                     self.set_context_for(self.guesser, self.formatter.to_gm_reprompt_for_guesser(self.state.error))
@@ -276,12 +281,12 @@ class Wordle(DialogueGameMaster):
                 # perform re-prompting up to N times
                 self.state.reprompt_attempts += 1
                 if self.state.reprompt_attempts > self.state.max_retry_per_error["INVALID_FORMAT"]:
-                    self.log_to_self("invalid format", self.state.words["game_abort"])
+                    self.log_to_self("invalid format", f'{self.state.words["game_abort"]} (abort reason: {self.state.error.key})')
                     self.state.aborted = True
                 else:  # adjust re-prompt text
                     self.set_context_for(self.guesser, self.formatter.to_gm_reprompt_for_guesser(self.state.error))
             else:
-                self.log_to_self("invalid format", self.state.words["game_abort"])
+                self.log_to_self("invalid format", f'{self.state.words["game_abort"]} (abort reason: {self.state.error.key})')
                 self.state.aborted = True
             return False
         return True
