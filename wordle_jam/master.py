@@ -63,13 +63,18 @@ class ResponseFormatter:
         # the format problem), then the exact output contract with a concrete example.
         # (Previously the length error just said "4ではありません" with no count, and the
         # format example was a placeholder, so models could not correct themselves.)
+        # The last line targets small models (Gemma E2B): after the first reprompt they
+        # start with 説明: but then QUOTE the contract back into the guess slot and ask
+        # for the target word. Make explicit that the example is an example, that a word
+        # already exists, and that they must produce their own guess.
         fmt = self.words['error_prompt_text']
         return (
             f"{self.words['game_error']}{error.reason}\n"
             f"回答は必ず「説明:」から始めてください。その前に挨拶や他の文章を書いてはいけません。「推測:」キーワードはちょうど1回だけ含めてください。\n"
             f"例:\n"
             f"{self.words['explanation_lang']} これは一般的な4モーラの日本語です。まずはこの単語から始めます。\n"
-            f"{self.words['guess_lang']} じょうほう\n\n"
+            f"{self.words['guess_lang']} じょうほう\n"
+            f"この例は例です。そのまま繰り返さないでください。目標の単語はすでに選ばれています。説明と、自分で選んだ推測の単語を必ず書いてください。\n\n"
             f"{fmt['RETRY']}"
         )
 
