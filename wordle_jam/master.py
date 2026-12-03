@@ -13,7 +13,7 @@ from clemcore.clemgame.metrics import METRIC_ABORTED, METRIC_SUCCESS, METRIC_LOS
     METRIC_REQUEST_COUNT_VIOLATED, METRIC_REQUEST_COUNT_PARSED, BENCH_SCORE
 
 from utils.guessvalidator import GuessValidator
-from utils.mora import count_mora
+from utils.mora import count_mora, to_mora_tiles
 from utils.compute_metrics import turns_closeness, turns_strategy
 
 logger = logging.getLogger(__name__)
@@ -59,12 +59,19 @@ class ResponseFormatter:
         return '\n'.join(f'{key} = {value}' for key, value in stats.items())
 
     def to_gm_reprompt_for_guesser(self, error: ResponseError):
-        return (f"{self.words['error_prompt_text'][error.key]} "  # only white space separated
-                f"{self.words['error_prompt_text']['RETRY']}\n\n"  # Please try again.
-                f"{self.words['error_prompt_text']['INVALID_FORMAT']}\n"  # Provide your response only in this format.
-                f"{self.words['explanation_lang']} {self.words['explanataion_details_lang']}\n"
-                f"{self.words['guess_lang']} {self.words['guess_word_lang']}"
-                )
+        # Informative correction: show the specific reason (e.g. the actual mora count /
+        # the format problem), then the exact output contract with a concrete example.
+        # (Previously the length error just said "4ではありません" with no count, and the
+        # format example was a placeholder, so models could not correct themselves.)
+        fmt = self.words['error_prompt_text']
+        return (
+            f"{self.words['game_error']}{error.reason}\n"
+            f"回答は必ず「説明:」から始めてください。その前に挨拶や他の文章を書いてはいけません。「推測:」キーワードはちょうど1回だけ含めてください。\n"
+            f"例:\n"
+            f"{self.words['explanation_lang']} これは一般的な4モーラの日本語です。まずはこの単語から始めます。\n"
+            f"{self.words['guess_lang']} じょうほう\n\n"
+            f"{fmt['RETRY']}"
+        )
 
     def to_gm_response_for_guesser(self, feedback: str):
         return (f"{self.words['guess_feedback_lang']} {feedback}\n\n"
@@ -166,12 +173,23 @@ def validate_guess(guess: str, words: Dict):
                                  key="INVALID_FORMAT")
 
     if count_mora(guess) != words["max_word_length"]:
-        raise WordLengthError(f"{words['response_lenth']}{words['max_word_length']}ではありません.",
-                                 key="INVALID_WORD_LENGTH")
+        m = count_mora(guess)
+        tiles = "/".join(to_mora_tiles(guess))
+        raise WordLengthError(
+            f"推測「{guess}」は{m}モーラ（{tiles}）です。"
+            f"ちょうど{words['max_word_length']}モーラ（音節）である必要があります。",
+            key="INVALID_WORD_LENGTH")
 
     if guess not in words["official_words_list"]:
-        raise UnknownFiveLetterWordError(words['response_invalid'],
-                                         key="NOT_VALID_WORD_FOR_GAME")
+        # Informative correction (was: static template 'このゲームでは「推測」は有効な単語
+        # ではありません。' where 推測 was literal template text, so the model could never
+        # tell WHICH word was rejected and just re-guessed character shuffles until the
+        # retry budget ran out). At this point format + length already passed, so name
+        # the actual word.
+        raise UnknownFiveLetterWordError(
+            f"推測「{guess}」はこのゲームの単語リストにありません。"
+            f"リストに載っているちょうど{words['max_word_length']}モーラ（音節）の単語を使ってください。",
+            key="NOT_VALID_WORD_FOR_GAME")
 
 
 @dataclass
@@ -285,6 +303,20 @@ class Wordle(DialogueGameMaster):
                     self.state.aborted = True
                 else:  # adjust re-prompt text
                     self.set_context_for(self.guesser, self.formatter.to_gm_reprompt_for_guesser(self.state.error))
+
+            elif isinstance(self.state.error, ParseError):
+                # Format/protocol errors (response not starting with 説明:, or two 推測: tags,
+                # etc.): retry up to the INVALID_FORMAT budget with a concrete-format reprompt
+                # instead of aborting after the first request. (Before this fix a ParseError
+                # fell into the else branch below and aborted immediately — this is why the
+                # small models aborted 100% on turn 1.)
+                self.state.reprompt_attempts += 1
+                if self.state.reprompt_attempts > self.state.max_retry_per_error["INVALID_FORMAT"]:
+                    self.log_to_self("invalid format", f'{self.state.words["game_abort"]} (abort reason: {self.state.error.key})')
+                    self.state.aborted = True
+                else:  # adjust re-prompt text
+                    self.set_context_for(self.guesser, self.formatter.to_gm_reprompt_for_guesser(self.state.error))
+
             else:
                 self.log_to_self("invalid format", f'{self.state.words["game_abort"]} (abort reason: {self.state.error.key})')
                 self.state.aborted = True
