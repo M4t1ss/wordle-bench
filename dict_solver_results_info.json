@@ -1,0 +1,7691 @@
+{
+ "generated": "2026-12-05T22:51:32+0900",
+ "base_seed": 20261205,
+ "n_seeds": 100,
+ "strategy": "info",
+ "strategy_desc": "coverage-probe front (maximize still-ambiguous unit coverage; commit to candidates once <=10 remain or <=2 guesses left)",
+ "note": "valid list = official_words_list + benchmark answer words (merged)",
+ "summary": {
+  "wordle": {
+   "display": "EN",
+   "n": 150,
+   "n_words": 12953,
+   "n_merged": 0,
+   "n_turns": 6,
+   "n_pool": 8314,
+   "n_seeds": 100,
+   "win_rate_mean": 92.66666666666667,
+   "win_rate_std": 0.0,
+   "win_rate_min": 92.66666666666667,
+   "win_rate_max": 92.66666666666667,
+   "ident_rate_mean": 95.33333333333333,
+   "ident_rate_std": 0.0,
+   "ident_rate_max": 95.33333333333333,
+   "avg_turns_wins_mean": 4.341223021582734,
+   "avg_turns_wins_std": 0.0352188217508383,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 2040,
+    "4": 6343,
+    "5": 4251,
+    "6": 1266
+   },
+   "dist_frac": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 14.676258992805755,
+    "4": 45.63309352517986,
+    "5": 30.58273381294964,
+    "6": 9.107913669064748
+   },
+   "per_tier_mean": {
+    "high": {
+     "win_rate_mean": 90.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "medium": {
+     "win_rate_mean": 96.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "low": {
+     "win_rate_mean": 92.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    }
+   },
+   "per_seed": [
+    {
+     "seed": 20261205,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.316546762589928,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261206,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261207,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.35251798561151,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261208,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.323741007194244,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261209,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261210,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.316546762589928,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261211,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.323741007194244,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261212,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261213,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.381294964028777,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261214,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261215,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.251798561151079,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261216,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.294964028776978,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261217,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.309352517985611,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261218,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.273381294964029,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261219,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.374100719424461,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261220,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261221,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.381294964028777,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261222,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.287769784172662,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261223,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.366906474820144,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261224,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261225,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.309352517985611,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261226,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.323741007194244,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261227,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.374100719424461,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261228,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.316546762589928,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261229,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.302158273381295,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261230,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.323741007194244,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261231,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.402877697841727,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261232,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261233,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261234,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.323741007194244,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261235,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.359712230215828,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261236,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.323741007194244,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261237,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261238,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.35251798561151,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261239,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261240,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.359712230215828,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261241,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261242,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.366906474820144,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261243,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.366906474820144,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261244,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261245,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.388489208633094,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261246,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.388489208633094,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261247,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.302158273381295,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261248,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.41726618705036,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261249,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.35251798561151,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261250,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.402877697841727,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261251,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261252,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261253,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.280575539568345,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261254,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.374100719424461,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261255,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.359712230215828,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261256,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.374100719424461,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261257,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261258,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.366906474820144,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261259,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.39568345323741,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261260,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.323741007194244,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261261,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.35251798561151,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261262,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.309352517985611,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261263,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.302158273381295,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261264,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.266187050359712,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261265,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.381294964028777,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261266,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.402877697841727,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261267,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.402877697841727,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261268,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.323741007194244,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261269,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.374100719424461,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261270,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261271,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.266187050359712,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261272,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.374100719424461,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261273,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.309352517985611,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261274,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261275,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.287769784172662,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261276,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.323741007194244,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261277,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.374100719424461,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261278,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.388489208633094,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261279,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.374100719424461,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261280,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.359712230215828,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261281,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261282,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.316546762589928,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261283,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.35251798561151,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261284,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.402877697841727,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261285,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.294964028776978,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261286,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261287,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.35251798561151,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261288,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.309352517985611,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261289,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261290,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261291,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.374100719424461,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261292,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261293,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.294964028776978,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261294,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.309352517985611,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261295,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.273381294964029,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261296,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.366906474820144,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261297,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261298,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.39568345323741,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261299,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.366906474820144,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261300,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.381294964028777,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261301,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.287769784172662,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261302,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.316546762589928,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261303,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261304,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    }
+   ]
+  },
+  "wordle_de": {
+   "display": "DE",
+   "n": 150,
+   "n_words": 24778,
+   "n_merged": 0,
+   "n_turns": 6,
+   "n_pool": 14887,
+   "n_seeds": 100,
+   "win_rate_mean": 89.33333333333333,
+   "win_rate_std": 0.0,
+   "win_rate_min": 89.33333333333333,
+   "win_rate_max": 89.33333333333333,
+   "ident_rate_mean": 92.0,
+   "ident_rate_std": 0.0,
+   "ident_rate_max": 92.0,
+   "avg_turns_wins_mean": 4.490149253731343,
+   "avg_turns_wins_std": 0.04421136377689225,
+   "dist": {
+    "1": 0,
+    "2": 33,
+    "3": 2218,
+    "4": 4766,
+    "5": 3914,
+    "6": 2469
+   },
+   "dist_frac": {
+    "1": 0.0,
+    "2": 0.2462686567164179,
+    "3": 16.55223880597015,
+    "4": 35.56716417910448,
+    "5": 29.208955223880597,
+    "6": 18.425373134328357
+   },
+   "per_tier_mean": {
+    "high": {
+     "win_rate_mean": 92.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "medium": {
+     "win_rate_mean": 90.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "low": {
+     "win_rate_mean": 86.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    }
+   },
+   "per_seed": [
+    {
+     "seed": 20261205,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.5,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261206,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.559701492537314,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261207,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.529850746268656,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261208,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.462686567164179,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261209,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.507462686567164,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261210,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.514925373134329,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261211,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.440298507462686,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261212,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.395522388059701,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261213,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.432835820895522,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261214,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.537313432835821,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261215,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.5,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261216,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.470149253731344,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261217,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.552238805970149,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261218,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.507462686567164,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261219,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.537313432835821,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261220,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.492537313432836,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261221,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.552238805970149,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261222,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.447761194029851,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261223,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.41044776119403,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261224,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.440298507462686,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261225,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.522388059701493,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261226,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.544776119402985,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261227,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.529850746268656,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261228,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.477611940298507,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261229,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.455223880597015,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261230,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.470149253731344,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261231,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.455223880597015,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261232,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.417910447761194,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261233,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.552238805970149,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261234,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.507462686567164,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261235,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.537313432835821,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261236,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.507462686567164,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261237,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.492537313432836,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261238,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.522388059701493,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261239,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.544776119402985,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261240,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.41044776119403,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261241,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.5,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261242,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.455223880597015,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261243,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.440298507462686,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261244,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.552238805970149,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261245,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.485074626865671,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261246,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.477611940298507,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261247,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.447761194029851,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261248,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.425373134328358,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261249,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.477611940298507,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261250,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.507462686567164,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261251,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.529850746268656,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261252,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.5,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261253,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.507462686567164,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261254,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.440298507462686,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261255,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.455223880597015,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261256,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.514925373134329,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261257,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.440298507462686,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261258,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.425373134328358,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261259,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.477611940298507,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261260,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.507462686567164,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261261,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.522388059701493,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261262,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.462686567164179,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261263,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.559701492537314,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261264,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.529850746268656,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261265,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.462686567164179,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261266,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.447761194029851,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261267,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.5,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261268,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.485074626865671,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261269,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.552238805970149,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261270,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.507462686567164,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261271,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.477611940298507,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261272,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.455223880597015,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261273,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.455223880597015,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261274,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.462686567164179,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261275,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.567164179104478,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261276,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.455223880597015,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261277,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.544776119402985,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261278,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.477611940298507,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261279,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.402985074626866,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261280,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.559701492537314,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261281,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.5,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261282,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.447761194029851,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261283,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.485074626865671,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261284,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.41044776119403,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261285,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.462686567164179,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261286,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.455223880597015,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261287,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.522388059701493,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261288,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.529850746268656,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261289,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.507462686567164,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261290,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.462686567164179,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261291,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.432835820895522,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261292,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.507462686567164,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261293,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.402985074626866,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261294,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.477611940298507,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261295,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.537313432835821,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261296,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.514925373134329,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261297,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.522388059701493,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261298,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.544776119402985,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261299,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.5,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261300,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.574626865671642,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261301,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.470149253731344,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261302,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.447761194029851,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261303,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.552238805970149,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    },
+    {
+     "seed": 20261304,
+     "wins": 134,
+     "win_rate": 89.33333333333333,
+     "avg_turns_wins": 4.552238805970149,
+     "identifiable": 138,
+     "ident_rate": 92.0
+    }
+   ]
+  },
+  "wordle_es": {
+   "display": "ES",
+   "n": 150,
+   "n_words": 23422,
+   "n_merged": 0,
+   "n_turns": 6,
+   "n_pool": 14280,
+   "n_seeds": 100,
+   "win_rate_mean": 88.66666666666667,
+   "win_rate_std": 0.0,
+   "win_rate_min": 88.66666666666667,
+   "win_rate_max": 88.66666666666667,
+   "ident_rate_mean": 92.66666666666667,
+   "ident_rate_std": 0.0,
+   "ident_rate_max": 92.66666666666667,
+   "avg_turns_wins_mean": 4.580676691729323,
+   "avg_turns_wins_std": 0.02858834085921579,
+   "dist": {
+    "1": 0,
+    "2": 32,
+    "3": 1348,
+    "4": 5183,
+    "5": 4339,
+    "6": 2398
+   },
+   "dist_frac": {
+    "1": 0.0,
+    "2": 0.24060150375939848,
+    "3": 10.135338345864662,
+    "4": 38.96992481203007,
+    "5": 32.62406015037594,
+    "6": 18.030075187969924
+   },
+   "per_tier_mean": {
+    "high": {
+     "win_rate_mean": 94.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "medium": {
+     "win_rate_mean": 92.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "low": {
+     "win_rate_mean": 80.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    }
+   },
+   "per_seed": [
+    {
+     "seed": 20261205,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.541353383458647,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261206,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.586466165413534,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261207,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.631578947368421,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261208,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.578947368421052,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261209,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.601503759398496,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261210,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.586466165413534,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261211,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.518796992481203,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261212,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.541353383458647,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261213,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.578947368421052,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261214,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.586466165413534,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261215,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.541353383458647,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261216,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.631578947368421,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261217,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.548872180451128,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261218,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.593984962406015,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261219,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.593984962406015,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261220,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.571428571428571,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261221,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.56390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261222,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.609022556390977,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261223,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.601503759398496,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261224,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.571428571428571,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261225,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.62406015037594,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261226,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.609022556390977,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261227,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.586466165413534,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261228,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.578947368421052,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261229,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.578947368421052,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261230,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.609022556390977,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261231,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.639097744360902,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261232,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.616541353383458,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261233,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.556390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261234,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.593984962406015,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261235,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.571428571428571,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261236,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.609022556390977,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261237,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.62406015037594,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261238,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.601503759398496,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261239,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.518796992481203,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261240,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.56390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261241,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.541353383458647,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261242,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.586466165413534,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261243,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.571428571428571,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261244,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.571428571428571,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261245,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.616541353383458,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261246,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.518796992481203,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261247,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.631578947368421,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261248,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.578947368421052,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261249,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.578947368421052,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261250,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.533834586466165,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261251,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.631578947368421,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261252,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.601503759398496,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261253,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.578947368421052,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261254,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.578947368421052,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261255,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.578947368421052,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261256,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.571428571428571,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261257,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.616541353383458,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261258,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.571428571428571,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261259,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.56390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261260,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.556390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261261,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.586466165413534,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261262,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.578947368421052,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261263,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.586466165413534,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261264,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.556390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261265,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.609022556390977,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261266,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.62406015037594,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261267,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.631578947368421,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261268,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.541353383458647,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261269,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.511278195488722,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261270,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.556390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261271,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.593984962406015,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261272,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.56390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261273,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.578947368421052,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261274,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.586466165413534,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261275,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.56390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261276,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.556390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261277,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.586466165413534,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261278,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.578947368421052,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261279,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.556390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261280,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.601503759398496,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261281,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.533834586466165,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261282,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.586466165413534,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261283,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.586466165413534,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261284,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.548872180451128,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261285,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.556390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261286,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.56390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261287,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.571428571428571,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261288,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.601503759398496,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261289,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.62406015037594,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261290,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.541353383458647,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261291,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.593984962406015,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261292,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.593984962406015,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261293,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.62406015037594,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261294,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.56390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261295,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.541353383458647,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261296,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.56390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261297,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.601503759398496,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261298,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.62406015037594,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261299,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.56390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261300,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.601503759398496,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261301,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.578947368421052,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261302,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.56390977443609,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261303,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.578947368421052,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    },
+    {
+     "seed": 20261304,
+     "wins": 133,
+     "win_rate": 88.66666666666667,
+     "avg_turns_wins": 4.571428571428571,
+     "identifiable": 139,
+     "ident_rate": 92.66666666666667
+    }
+   ]
+  },
+  "wordle_et": {
+   "display": "ET",
+   "n": 150,
+   "n_words": 17727,
+   "n_merged": 0,
+   "n_turns": 6,
+   "n_pool": 9396,
+   "n_seeds": 100,
+   "win_rate_mean": 90.66666666666667,
+   "win_rate_std": 0.0,
+   "win_rate_min": 90.66666666666667,
+   "win_rate_max": 90.66666666666667,
+   "ident_rate_mean": 94.66666666666667,
+   "ident_rate_std": 0.0,
+   "ident_rate_max": 94.66666666666667,
+   "avg_turns_wins_mean": 4.417794117647059,
+   "avg_turns_wins_std": 0.03607260316309228,
+   "dist": {
+    "1": 0,
+    "2": 21,
+    "3": 2218,
+    "4": 5262,
+    "5": 4256,
+    "6": 1843
+   },
+   "dist_frac": {
+    "1": 0.0,
+    "2": 0.15441176470588236,
+    "3": 16.308823529411764,
+    "4": 38.69117647058823,
+    "5": 31.294117647058822,
+    "6": 13.551470588235293
+   },
+   "per_tier_mean": {
+    "high": {
+     "win_rate_mean": 94.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "medium": {
+     "win_rate_mean": 90.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "low": {
+     "win_rate_mean": 88.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    }
+   },
+   "per_seed": [
+    {
+     "seed": 20261205,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.367647058823529,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261206,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.397058823529412,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261207,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.389705882352941,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261208,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.485294117647059,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261209,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.455882352941177,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261210,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.352941176470588,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261211,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.397058823529412,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261212,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.463235294117647,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261213,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.404411764705882,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261214,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4338235294117645,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261215,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.411764705882353,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261216,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.411764705882353,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261217,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.477941176470588,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261218,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.389705882352941,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261219,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.397058823529412,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261220,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.352941176470588,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261221,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.411764705882353,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261222,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.477941176470588,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261223,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.360294117647059,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261224,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4338235294117645,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261225,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.382352941176471,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261226,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.455882352941177,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261227,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.397058823529412,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261228,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4338235294117645,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261229,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4338235294117645,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261230,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.397058823529412,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261231,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.492647058823529,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261232,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4411764705882355,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261233,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.477941176470588,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261234,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.345588235294118,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261235,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.404411764705882,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261236,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4338235294117645,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261237,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4338235294117645,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261238,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.411764705882353,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261239,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4411764705882355,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261240,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.419117647058823,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261241,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.411764705882353,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261242,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.455882352941177,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261243,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.367647058823529,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261244,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.404411764705882,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261245,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4338235294117645,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261246,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.426470588235294,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261247,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.404411764705882,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261248,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.419117647058823,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261249,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.404411764705882,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261250,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4411764705882355,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261251,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.419117647058823,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261252,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.330882352941177,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261253,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4338235294117645,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261254,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4411764705882355,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261255,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.397058823529412,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261256,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.375,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261257,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.485294117647059,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261258,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.426470588235294,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261259,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4338235294117645,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261260,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.455882352941177,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261261,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.367647058823529,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261262,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.404411764705882,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261263,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.397058823529412,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261264,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.411764705882353,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261265,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.382352941176471,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261266,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.382352941176471,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261267,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.411764705882353,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261268,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4411764705882355,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261269,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.397058823529412,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261270,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.367647058823529,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261271,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.470588235294118,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261272,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.375,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261273,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.470588235294118,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261274,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.389705882352941,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261275,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4338235294117645,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261276,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.397058823529412,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261277,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.397058823529412,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261278,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4411764705882355,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261279,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.330882352941177,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261280,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.382352941176471,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261281,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4411764705882355,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261282,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.397058823529412,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261283,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.426470588235294,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261284,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.455882352941177,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261285,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.404411764705882,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261286,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.485294117647059,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261287,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4411764705882355,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261288,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.397058823529412,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261289,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.4338235294117645,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261290,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.426470588235294,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261291,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.426470588235294,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261292,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.389705882352941,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261293,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.404411764705882,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261294,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.411764705882353,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261295,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.419117647058823,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261296,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.426470588235294,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261297,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.419117647058823,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261298,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.397058823529412,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261299,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.529411764705882,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261300,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.419117647058823,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261301,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.419117647058823,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261302,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.426470588235294,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261303,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.477941176470588,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261304,
+     "wins": 136,
+     "win_rate": 90.66666666666667,
+     "avg_turns_wins": 4.411764705882353,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    }
+   ]
+  },
+  "wordle_fr": {
+   "display": "FR",
+   "n": 150,
+   "n_words": 19988,
+   "n_merged": 0,
+   "n_turns": 6,
+   "n_pool": 12613,
+   "n_seeds": 100,
+   "win_rate_mean": 92.66666666666667,
+   "win_rate_std": 0.0,
+   "win_rate_min": 92.66666666666667,
+   "win_rate_max": 92.66666666666667,
+   "ident_rate_mean": 95.33333333333333,
+   "ident_rate_std": 0.0,
+   "ident_rate_max": 95.33333333333333,
+   "avg_turns_wins_mean": 4.330431654676259,
+   "avg_turns_wins_std": 0.03789468898183998,
+   "dist": {
+    "1": 0,
+    "2": 100,
+    "3": 2550,
+    "4": 5520,
+    "5": 4117,
+    "6": 1613
+   },
+   "dist_frac": {
+    "1": 0.0,
+    "2": 0.7194244604316546,
+    "3": 18.345323741007196,
+    "4": 39.71223021582734,
+    "5": 29.618705035971225,
+    "6": 11.60431654676259
+   },
+   "per_tier_mean": {
+    "high": {
+     "win_rate_mean": 92.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "medium": {
+     "win_rate_mean": 94.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "low": {
+     "win_rate_mean": 92.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    }
+   },
+   "per_seed": [
+    {
+     "seed": 20261205,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.294964028776978,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261206,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.316546762589928,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261207,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.258992805755396,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261208,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.366906474820144,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261209,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.280575539568345,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261210,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.359712230215828,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261211,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.35251798561151,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261212,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.35251798561151,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261213,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.273381294964029,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261214,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.287769784172662,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261215,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.41726618705036,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261216,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.280575539568345,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261217,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261218,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.273381294964029,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261219,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261220,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261221,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.35251798561151,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261222,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.366906474820144,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261223,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.35251798561151,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261224,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.251798561151079,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261225,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261226,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.302158273381295,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261227,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261228,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261229,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261230,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261231,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.266187050359712,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261232,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.35251798561151,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261233,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.39568345323741,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261234,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.280575539568345,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261235,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.258992805755396,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261236,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261237,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.294964028776978,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261238,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.323741007194244,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261239,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.323741007194244,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261240,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.366906474820144,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261241,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.359712230215828,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261242,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261243,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261244,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261245,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.35251798561151,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261246,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261247,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.273381294964029,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261248,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.402877697841727,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261249,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.39568345323741,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261250,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.287769784172662,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261251,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.316546762589928,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261252,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.323741007194244,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261253,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261254,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261255,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.366906474820144,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261256,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.316546762589928,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261257,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.381294964028777,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261258,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.258992805755396,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261259,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.294964028776978,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261260,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.402877697841727,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261261,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.35251798561151,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261262,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.294964028776978,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261263,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.388489208633094,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261264,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261265,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261266,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.316546762589928,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261267,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.316546762589928,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261268,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.35251798561151,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261269,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.309352517985611,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261270,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.309352517985611,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261271,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261272,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261273,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.316546762589928,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261274,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.359712230215828,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261275,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.316546762589928,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261276,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.287769784172662,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261277,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.302158273381295,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261278,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.316546762589928,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261279,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.402877697841727,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261280,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.316546762589928,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261281,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261282,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.302158273381295,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261283,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.359712230215828,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261284,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.374100719424461,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261285,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.302158273381295,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261286,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.388489208633094,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261287,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.381294964028777,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261288,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.294964028776978,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261289,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261290,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261291,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.374100719424461,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261292,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.287769784172662,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261293,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.359712230215828,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261294,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.302158273381295,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261295,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.388489208633094,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261296,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.345323741007194,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261297,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261298,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.244604316546763,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261299,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.338129496402877,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261300,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.266187050359712,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261301,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.323741007194244,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261302,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.359712230215828,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261303,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.366906474820144,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    },
+    {
+     "seed": 20261304,
+     "wins": 139,
+     "win_rate": 92.66666666666667,
+     "avg_turns_wins": 4.330935251798561,
+     "identifiable": 143,
+     "ident_rate": 95.33333333333333
+    }
+   ]
+  },
+  "wordle_jam": {
+   "display": "JA(4mo/8g)",
+   "n": 150,
+   "n_words": 36950,
+   "n_merged": 0,
+   "n_turns": 8,
+   "n_pool": 31871,
+   "n_seeds": 100,
+   "win_rate_mean": 62.666666666666664,
+   "win_rate_std": 0.0,
+   "win_rate_min": 62.666666666666664,
+   "win_rate_max": 62.666666666666664,
+   "ident_rate_mean": 64.0,
+   "ident_rate_std": 0.0,
+   "ident_rate_max": 64.0,
+   "avg_turns_wins_mean": 5.674893617021277,
+   "avg_turns_wins_std": 0.028239421315807714,
+   "dist": {
+    "1": 0,
+    "2": 51,
+    "3": 1084,
+    "4": 1162,
+    "5": 2228,
+    "6": 1496,
+    "7": 1806,
+    "8": 1573
+   },
+   "dist_frac": {
+    "1": 0.0,
+    "2": 0.5425531914893617,
+    "3": 11.53191489361702,
+    "4": 12.361702127659575,
+    "5": 23.70212765957447,
+    "6": 15.914893617021276,
+    "7": 19.21276595744681,
+    "8": 16.73404255319149
+   },
+   "per_tier_mean": {
+    "high": {
+     "win_rate_mean": 70.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "medium": {
+     "win_rate_mean": 66.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "low": {
+     "win_rate_mean": 52.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    }
+   },
+   "per_seed": [
+    {
+     "seed": 20261205,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.691489361702128,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261206,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.680851063829787,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261207,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.627659574468085,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261208,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.702127659574468,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261209,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.680851063829787,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261210,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.659574468085107,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261211,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.670212765957447,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261212,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.659574468085107,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261213,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.691489361702128,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261214,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.648936170212766,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261215,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.638297872340425,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261216,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.691489361702128,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261217,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.691489361702128,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261218,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.691489361702128,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261219,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.712765957446808,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261220,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.712765957446808,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261221,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.648936170212766,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261222,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.670212765957447,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261223,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.712765957446808,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261224,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.617021276595745,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261225,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.670212765957447,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261226,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.627659574468085,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261227,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.648936170212766,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261228,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.680851063829787,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261229,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.680851063829787,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261230,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.670212765957447,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261231,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.627659574468085,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261232,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.659574468085107,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261233,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.702127659574468,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261234,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.638297872340425,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261235,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.73404255319149,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261236,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.680851063829787,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261237,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.702127659574468,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261238,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.691489361702128,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261239,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.670212765957447,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261240,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.670212765957447,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261241,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.680851063829787,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261242,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.702127659574468,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261243,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.617021276595745,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261244,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.670212765957447,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261245,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.638297872340425,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261246,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.723404255319149,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261247,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.659574468085107,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261248,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.638297872340425,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261249,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.680851063829787,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261250,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.670212765957447,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261251,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.638297872340425,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261252,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.638297872340425,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261253,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.702127659574468,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261254,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.659574468085107,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261255,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.659574468085107,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261256,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.670212765957447,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261257,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.670212765957447,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261258,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.648936170212766,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261259,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.659574468085107,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261260,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.648936170212766,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261261,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.702127659574468,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261262,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.691489361702128,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261263,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.680851063829787,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261264,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.670212765957447,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261265,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.691489361702128,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261266,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.74468085106383,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261267,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.702127659574468,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261268,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.680851063829787,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261269,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.670212765957447,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261270,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.648936170212766,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261271,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.617021276595745,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261272,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.691489361702128,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261273,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.670212765957447,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261274,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.670212765957447,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261275,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.691489361702128,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261276,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.702127659574468,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261277,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.702127659574468,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261278,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.670212765957447,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261279,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.680851063829787,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261280,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.659574468085107,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261281,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.659574468085107,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261282,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.627659574468085,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261283,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.680851063829787,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261284,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.659574468085107,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261285,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.691489361702128,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261286,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.712765957446808,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261287,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.712765957446808,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261288,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.691489361702128,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261289,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.702127659574468,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261290,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.659574468085107,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261291,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.680851063829787,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261292,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.617021276595745,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261293,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.702127659574468,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261294,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.680851063829787,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261295,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.702127659574468,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261296,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.680851063829787,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261297,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.702127659574468,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261298,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.73404255319149,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261299,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.691489361702128,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261300,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.6063829787234045,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261301,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.691489361702128,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261302,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.691489361702128,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261303,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.702127659574468,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    },
+    {
+     "seed": 20261304,
+     "wins": 94,
+     "win_rate": 62.666666666666664,
+     "avg_turns_wins": 5.638297872340425,
+     "identifiable": 96,
+     "ident_rate": 64.0
+    }
+   ]
+  },
+  "wordle_lt": {
+   "display": "LT",
+   "n": 150,
+   "n_words": 17183,
+   "n_merged": 0,
+   "n_turns": 6,
+   "n_pool": 11631,
+   "n_seeds": 100,
+   "win_rate_mean": 93.33333333333333,
+   "win_rate_std": 0.0,
+   "win_rate_min": 93.33333333333333,
+   "win_rate_max": 93.33333333333333,
+   "ident_rate_mean": 98.0,
+   "ident_rate_std": 0.0,
+   "ident_rate_max": 98.0,
+   "avg_turns_wins_mean": 4.2919285714285715,
+   "avg_turns_wins_std": 0.034369763051916594,
+   "dist": {
+    "1": 0,
+    "2": 300,
+    "3": 3075,
+    "4": 4983,
+    "5": 3522,
+    "6": 2120
+   },
+   "dist_frac": {
+    "1": 0.0,
+    "2": 2.142857142857143,
+    "3": 21.964285714285715,
+    "4": 35.59285714285714,
+    "5": 25.15714285714286,
+    "6": 15.142857142857142
+   },
+   "per_tier_mean": {
+    "high": {
+     "win_rate_mean": 96.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "medium": {
+     "win_rate_mean": 96.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "low": {
+     "win_rate_mean": 88.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    }
+   },
+   "per_seed": [
+    {
+     "seed": 20261205,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.321428571428571,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261206,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.328571428571428,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261207,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.307142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261208,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.314285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261209,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.285714285714286,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261210,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.3,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261211,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.335714285714285,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261212,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.307142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261213,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.214285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261214,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.257142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261215,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.285714285714286,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261216,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.314285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261217,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.2785714285714285,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261218,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.307142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261219,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.264285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261220,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.335714285714285,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261221,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.292857142857143,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261222,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.3,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261223,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.271428571428571,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261224,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.335714285714285,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261225,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.271428571428571,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261226,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.371428571428571,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261227,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.2785714285714285,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261228,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.357142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261229,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.3,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261230,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.3,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261231,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.264285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261232,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.292857142857143,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261233,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.3,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261234,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.307142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261235,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.2785714285714285,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261236,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.271428571428571,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261237,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.3,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261238,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.214285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261239,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.314285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261240,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.292857142857143,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261241,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.35,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261242,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.2785714285714285,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261243,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.264285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261244,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.292857142857143,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261245,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.357142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261246,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.321428571428571,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261247,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.25,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261248,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.314285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261249,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.378571428571429,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261250,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.335714285714285,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261251,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.314285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261252,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.285714285714286,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261253,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.271428571428571,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261254,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.264285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261255,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.228571428571429,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261256,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.285714285714286,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261257,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.285714285714286,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261258,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.235714285714286,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261259,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.3428571428571425,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261260,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.264285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261261,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.292857142857143,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261262,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.357142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261263,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.3,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261264,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.257142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261265,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.25,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261266,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.307142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261267,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.307142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261268,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.257142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261269,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.257142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261270,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.292857142857143,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261271,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.228571428571429,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261272,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.3,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261273,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.2785714285714285,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261274,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.285714285714286,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261275,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.2785714285714285,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261276,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.271428571428571,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261277,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.242857142857143,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261278,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.264285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261279,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.271428571428571,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261280,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.257142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261281,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.2785714285714285,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261282,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.2785714285714285,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261283,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.3,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261284,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.328571428571428,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261285,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.292857142857143,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261286,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.285714285714286,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261287,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.2785714285714285,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261288,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.35,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261289,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.3,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261290,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.242857142857143,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261291,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.242857142857143,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261292,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.328571428571428,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261293,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.335714285714285,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261294,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.285714285714286,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261295,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.364285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261296,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.321428571428571,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261297,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.257142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261298,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.242857142857143,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261299,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.314285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261300,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.3,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261301,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.257142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261302,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.257142857142857,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261303,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.314285714285714,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    },
+    {
+     "seed": 20261304,
+     "wins": 140,
+     "win_rate": 93.33333333333333,
+     "avg_turns_wins": 4.285714285714286,
+     "identifiable": 147,
+     "ident_rate": 98.0
+    }
+   ]
+  },
+  "wordle_lv": {
+   "display": "LV",
+   "n": 150,
+   "n_words": 22442,
+   "n_merged": 33,
+   "n_turns": 6,
+   "n_pool": 16050,
+   "n_seeds": 100,
+   "win_rate_mean": 79.33333333333333,
+   "win_rate_std": 0.0,
+   "win_rate_min": 79.33333333333333,
+   "win_rate_max": 79.33333333333333,
+   "ident_rate_mean": 84.0,
+   "ident_rate_std": 0.0,
+   "ident_rate_max": 84.0,
+   "avg_turns_wins_mean": 4.702605042016807,
+   "avg_turns_wins_std": 0.04104583977955384,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 1315,
+    "4": 3613,
+    "5": 4268,
+    "6": 2704
+   },
+   "dist_frac": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 11.050420168067227,
+    "4": 30.361344537815125,
+    "5": 35.865546218487395,
+    "6": 22.722689075630253
+   },
+   "per_tier_mean": {
+    "high": {
+     "win_rate_mean": 78.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "medium": {
+     "win_rate_mean": 82.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "low": {
+     "win_rate_mean": 78.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    }
+   },
+   "per_seed": [
+    {
+     "seed": 20261205,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.65546218487395,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261206,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.73109243697479,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261207,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.714285714285714,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261208,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261209,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.7478991596638656,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261210,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.697478991596639,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261211,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.756302521008403,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261212,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.705882352941177,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261213,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261214,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.705882352941177,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261215,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.697478991596639,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261216,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.73109243697479,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261217,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.73109243697479,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261218,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.689075630252101,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261219,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.705882352941177,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261220,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.65546218487395,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261221,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.714285714285714,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261222,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.73109243697479,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261223,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.722689075630252,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261224,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.739495798319328,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261225,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.781512605042017,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261226,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.714285714285714,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261227,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.689075630252101,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261228,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.739495798319328,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261229,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.756302521008403,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261230,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.714285714285714,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261231,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.689075630252101,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261232,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.73109243697479,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261233,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.663865546218488,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261234,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.697478991596639,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261235,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.6722689075630255,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261236,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.630252100840337,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261237,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.647058823529412,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261238,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.697478991596639,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261239,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.7899159663865545,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261240,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.73109243697479,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261241,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.689075630252101,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261242,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.739495798319328,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261243,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261244,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.6722689075630255,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261245,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261246,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.764705882352941,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261247,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.697478991596639,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261248,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.705882352941177,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261249,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.65546218487395,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261250,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.714285714285714,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261251,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.638655462184874,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261252,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.663865546218488,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261253,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261254,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.7478991596638656,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261255,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.6722689075630255,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261256,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.823529411764706,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261257,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.697478991596639,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261258,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.6722689075630255,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261259,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.714285714285714,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261260,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.73109243697479,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261261,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.823529411764706,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261262,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.65546218487395,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261263,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.6722689075630255,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261264,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.705882352941177,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261265,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.5966386554621845,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261266,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.647058823529412,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261267,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.722689075630252,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261268,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261269,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.689075630252101,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261270,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.65546218487395,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261271,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261272,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.705882352941177,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261273,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261274,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261275,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.697478991596639,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261276,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.621848739495798,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261277,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261278,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.739495798319328,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261279,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261280,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.7478991596638656,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261281,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261282,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.73109243697479,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261283,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.739495798319328,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261284,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.65546218487395,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261285,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.705882352941177,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261286,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.705882352941177,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261287,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.739495798319328,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261288,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.7478991596638656,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261289,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.638655462184874,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261290,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261291,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.7899159663865545,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261292,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261293,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.739495798319328,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261294,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261295,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.65546218487395,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261296,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.714285714285714,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261297,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.680672268907563,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261298,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.722689075630252,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261299,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.663865546218488,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261300,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.6722689075630255,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261301,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.739495798319328,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261302,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.65546218487395,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261303,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.714285714285714,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    },
+    {
+     "seed": 20261304,
+     "wins": 119,
+     "win_rate": 79.33333333333333,
+     "avg_turns_wins": 4.781512605042017,
+     "identifiable": 126,
+     "ident_rate": 84.0
+    }
+   ]
+  },
+  "wordle_pt": {
+   "display": "PT",
+   "n": 150,
+   "n_words": 15229,
+   "n_merged": 0,
+   "n_turns": 6,
+   "n_pool": 9483,
+   "n_seeds": 100,
+   "win_rate_mean": 92.0,
+   "win_rate_std": 0.0,
+   "win_rate_min": 92.0,
+   "win_rate_max": 92.0,
+   "ident_rate_mean": 94.66666666666667,
+   "ident_rate_std": 0.0,
+   "ident_rate_max": 94.66666666666667,
+   "avg_turns_wins_mean": 4.390434782608696,
+   "avg_turns_wins_std": 0.031855718630942886,
+   "dist": {
+    "1": 0,
+    "2": 228,
+    "3": 2296,
+    "4": 5463,
+    "5": 3486,
+    "6": 2327
+   },
+   "dist_frac": {
+    "1": 0.0,
+    "2": 1.6521739130434783,
+    "3": 16.63768115942029,
+    "4": 39.58695652173913,
+    "5": 25.26086956521739,
+    "6": 16.86231884057971
+   },
+   "per_tier_mean": {
+    "high": {
+     "win_rate_mean": 98.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "medium": {
+     "win_rate_mean": 94.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    },
+    "low": {
+     "win_rate_mean": 84.0,
+     "win_rate_std": 0.0,
+     "n": 50
+    }
+   },
+   "per_seed": [
+    {
+     "seed": 20261205,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.427536231884058,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261206,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.36231884057971,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261207,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.398550724637682,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261208,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.355072463768116,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261209,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.3478260869565215,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261210,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.405797101449275,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261211,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.36231884057971,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261212,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.369565217391305,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261213,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.427536231884058,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261214,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.413043478260869,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261215,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.36231884057971,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261216,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.369565217391305,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261217,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.398550724637682,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261218,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.3478260869565215,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261219,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.3768115942028984,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261220,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.3478260869565215,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261221,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.369565217391305,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261222,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.398550724637682,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261223,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.398550724637682,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261224,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.384057971014493,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261225,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.391304347826087,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261226,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.413043478260869,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261227,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.340579710144928,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261228,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.3478260869565215,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261229,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.420289855072464,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261230,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.391304347826087,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261231,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.420289855072464,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261232,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.369565217391305,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261233,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.391304347826087,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261234,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.3478260869565215,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261235,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.442028985507246,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261236,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.391304347826087,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261237,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.398550724637682,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261238,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.326086956521739,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261239,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.391304347826087,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261240,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.398550724637682,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261241,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.3478260869565215,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261242,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.333333333333333,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261243,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.369565217391305,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261244,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.384057971014493,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261245,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.355072463768116,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261246,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.420289855072464,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261247,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.413043478260869,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261248,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.384057971014493,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261249,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.3768115942028984,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261250,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.471014492753623,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261251,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.398550724637682,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261252,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.384057971014493,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261253,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.384057971014493,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261254,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.427536231884058,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261255,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.398550724637682,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261256,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.36231884057971,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261257,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.3768115942028984,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261258,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.3768115942028984,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261259,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.413043478260869,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261260,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.391304347826087,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261261,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.449275362318841,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261262,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.36231884057971,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261263,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.427536231884058,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261264,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.427536231884058,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261265,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.384057971014493,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261266,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.427536231884058,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261267,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.413043478260869,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261268,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.369565217391305,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261269,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.3768115942028984,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261270,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.398550724637682,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261271,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.36231884057971,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261272,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.405797101449275,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261273,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.398550724637682,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261274,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.420289855072464,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261275,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.326086956521739,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261276,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.340579710144928,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261277,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.369565217391305,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261278,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.442028985507246,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261279,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.398550724637682,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261280,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.449275362318841,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261281,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.413043478260869,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261282,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.369565217391305,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261283,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.413043478260869,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261284,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.420289855072464,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261285,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.427536231884058,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261286,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.398550724637682,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261287,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.318840579710145,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261288,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.391304347826087,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261289,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.398550724637682,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261290,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.36231884057971,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261291,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.427536231884058,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261292,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.405797101449275,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261293,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.391304347826087,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261294,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.391304347826087,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261295,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.391304347826087,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261296,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.318840579710145,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261297,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.3768115942028984,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261298,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.413043478260869,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261299,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.384057971014493,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261300,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.471014492753623,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261301,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.427536231884058,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261302,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.442028985507246,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261303,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.369565217391305,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    },
+    {
+     "seed": 20261304,
+     "wins": 138,
+     "win_rate": 92.0,
+     "avg_turns_wins": 4.398550724637682,
+     "identifiable": 142,
+     "ident_rate": 94.66666666666667
+    }
+   ]
+  }
+ }
+}
