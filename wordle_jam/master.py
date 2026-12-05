@@ -109,7 +109,26 @@ class WordGuesser(Player):
 
 
 def parse_response(player: Player, response: str, words: Dict) -> Tuple[str, str]:
-    """Parse guesser response and extract guess and explanation"""
+    """Parse guesser response and extract guess and explanation.
+
+    Strict parse first (original behavior, byte-for-byte). If that raises
+    ParseError, retry once on a lenient view: drop the thinking preamble up
+    to and including the last closing thinking tag (e.g. Qwen3.5-27B) and
+    normalize fullwidth colons to halfwidth. Responses that pass the strict
+    rules keep their original result, so no previously-valid parse regresses.
+    """
+    try:
+        return _parse_strict(response, words)
+    except ParseError:
+        lenient = response
+        if '</think>' in lenient:
+            lenient = lenient.rsplit('</think>', 1)[1]
+        lenient = lenient.replace('：', ":")
+        return _parse_strict(lenient, words)
+
+
+def _parse_strict(response: str, words: Dict) -> Tuple[str, str]:
+    """Strict parse: original wordle_jam rules, unchanged."""
 
     response = response.replace("<|im_end|>", "").replace("*", "").replace("推測:  \n", "推測: ").replace("推測: \n", "推測: ").replace("推測:  ", "推測: ")
 
