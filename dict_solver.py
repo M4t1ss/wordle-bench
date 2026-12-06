@@ -45,7 +45,7 @@ sys.path.insert(0, BASE)
 VARIANTS = ["wordle", "wordle_de", "wordle_es", "wordle_et", "wordle_fr",
             "wordle_jam", "wordle_lt", "wordle_lv", "wordle_pt"]
 DISPLAY = {"wordle": "EN", "wordle_de": "DE", "wordle_es": "ES", "wordle_et": "ET",
-           "wordle_fr": "FR", "wordle_jam": "JA(4mo/8g)",
+           "wordle_fr": "FR", "wordle_jam": "JA",
            "wordle_lt": "LT", "wordle_lv": "LV", "wordle_pt": "PT"}
 BASE_SEED = 20261205
 COMMIT_T = 10  # info strategy: play candidates once the set is this small
