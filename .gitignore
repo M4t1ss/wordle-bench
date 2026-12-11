@@ -16,3 +16,4 @@ game_registry.json
 model_registry.json
 # custom backends
 *_api.py
+wandb/
